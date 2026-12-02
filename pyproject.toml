@@ -1,0 +1,34 @@
+[project]
+name = "browser-ai-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "nithin p hegde", email = "nithinphegde@gmail.com" }
+]
+requires-python = ">=3.11,<4.0"
+dependencies = [
+    "browser-use[memory]==0.1.48",
+    "gradio==5.31.0",
+    "json-repair>=0.64.10",
+    "langchain-community>=0.3.20",
+    "langchain-ibm==0.3.10",
+    "langchain-mcp-adapters==0.0.9",
+    "langchain-mistralai==0.2.4",
+    "langgraph==0.3.34",
+    "maincontentextractor==0.0.4",
+    "playwright>=1.65.2",
+    "pyperclip==1.9.0",
+    "sentence-transformers>=6.3.0",
+    "setuptools>=84.2.1",
+]
+
+[project.scripts]
+browser-ai-agent = "browser_ai_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pyrefly]
+search-path = ["src", "web-ui"]
